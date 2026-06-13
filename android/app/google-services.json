@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "263498062707",
+    "project_id": "ad-medtwin-2026-6a1dd",
+    "storage_bucket": "ad-medtwin-2026-6a1dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:263498062707:android:a481d5038ecef2fe400306",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "263498062707-ekogbddcf98tgqrui8sq741uqq23haka.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-7HPgmWoW-1-t9GAtD_0WEQRMGmcKaqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "263498062707-ekogbddcf98tgqrui8sq741uqq23haka.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
